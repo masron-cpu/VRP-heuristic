@@ -11,7 +11,7 @@ import java.util.List;
 public class BatchRunner {
 
     // 配置你的 CSV 数据源路径 (请根据需要修改为你实际的测试集路径，比如 vrpnc2.csv)
-    private static final String DATA_FILE_PATH = "C:\\Users\\DELL\\Desktop\\javaCode\\jiangyi\\VRP\\src\\main\\resources\\vrpnc5.csv";
+    private static final String DATA_FILE_PATH = "C:\\Users\\DELL\\Desktop\\javaCode\\jiangyi\\VRP\\src\\main\\resources\\vrpnc4.csv";
 
     // 设置每个算法重复运行的次数
     private static final int RUN_TIMES = 10;
